@@ -1,0 +1,24 @@
+
+streamlit
+
+# LangChain
+langchain
+langchain-community
+langchain-core
+langchain-text-splitters
+
+# Groq LLM
+langchain-groq
+
+# Vector Database
+faiss-cpu
+
+# Embeddings
+sentence-transformers
+torch
+
+# PDF Processing
+pypdf
+
+# Environment Variables
+python-dotenv
